@@ -2,10 +2,10 @@
 	"response": [
 		{
 			"filename": "Project_Infinity-X-4.3-xpeng-19.12.2026-GAPPS-UNOFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/infinity-x/files/xpeng/17/gapps/Project_Infinity-X-4.3-xpeng-19.12.2026-GAPPS-UNOFFICIAL.zip",
-			"timestamp": 1797676900,
-			"md5": "e7886bcfe3f7fb182b2effee9859f4da",
-			"size": 2516328863,
+			"download": "https://huggingface.co/datasets/EzerMod/ezer-builds/resolve/main/Project_Infinity-X-4.3-xpeng-19.12.2026-GAPPS-UNOFFICIAL.zip",
+			"timestamp": 1797678771,
+			"md5": "296c89b2fc7df89d926fe9f01c2ade61",
+			"size": 2516333338,
 			"version": "4.3"
 		}
 	]
