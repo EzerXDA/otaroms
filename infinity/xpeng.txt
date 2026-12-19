@@ -1,0 +1,5 @@
+19.12.2026
+- Project Infinity-X v4.3 (Android 17)
+- Linux 6.6 Kernel
+- Adreno 863.1 with Vulkan 1.4 (xpvk)
+- SELinux Enforcing
